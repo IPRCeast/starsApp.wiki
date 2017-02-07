@@ -3,23 +3,23 @@
 ## Task: Create directory structure
 
 Backend
-   create : myapp
-   create : myapp/uploads
-   create : myapp/server.js
-   create : myapp/routes
-   create : myapp/models
-   create : myapp/routes/api.js
+  *  create : myapp
+*    create : myapp/uploads
+*    create : myapp/server.js
+*    create : myapp/routes
+*    create : myapp/models
+*    create : myapp/routes/api.js
 
 Frontend
-   create : myapp/public
-   create : myapp/public/scripts
-   create : myapp/public/scripts/controllers
-   create : myapp/public/scripts/services
-   create : myapp/public/scripts/app.js
-   create : myapp/public/images
-   create : myapp/public/stylesheets
-   create : myapp/public/stylesheets/style.css
-   create : myapp/public/views
+ *   create : myapp/public
+*    create : myapp/public/scripts
+*    create : myapp/public/scripts/controllers
+*    create : myapp/public/scripts/services
+*    create : myapp/public/scripts/app.js
+*    create : myapp/public/images
+*    create : myapp/public/stylesheets
+*    create : myapp/public/stylesheets/style.css
+*    create : myapp/public/views
 
 ## Task: Complete 'hello world' example
 reference: https://expressjs.com/en/starter/hello-world.html
