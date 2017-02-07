@@ -1,4 +1,4 @@
-# Express Setup
+# Scaffold App: Part One
 
 ## Task: Create directory structure
 
