@@ -3,7 +3,7 @@
 ## Task: Create directory structure
 
 Backend
-  *  create : myapp
+*  create : myapp
 *    create : myapp/uploads
 *    create : myapp/server.js
 *    create : myapp/routes
@@ -11,7 +11,7 @@ Backend
 *    create : myapp/routes/api.js
 
 Frontend
- *   create : myapp/public
+*   create : myapp/public
 *    create : myapp/public/scripts
 *    create : myapp/public/scripts/controllers
 *    create : myapp/public/scripts/services
