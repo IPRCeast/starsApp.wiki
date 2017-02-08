@@ -4,9 +4,9 @@
 Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
 
 ## Get libraries
-We’re using Angular, Bootstrap and Font Awesome. These libraries must be added to index.html.
+We’re using Angular, Bootstrap and Font Awesome. 
 
-### Learn about Bower Package Manager @ bower.org
+### Learn about Bower Package Manager @ https://bower.io/
 
 Install Angular, bootstrap and fontawesome libraries using bower package manager. Remember to install the packages in the public folder.
 
@@ -15,4 +15,6 @@ Install Angular, bootstrap and fontawesome libraries using bower package manager
 `bower install bootstrap --save`
 `bower install fontawesome --save`
 
- 
+ Add libraries to index.html.
+
+ ` <script src="bower_components/angular/angular.min.js"></script>`
