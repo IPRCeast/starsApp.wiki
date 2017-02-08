@@ -4,10 +4,10 @@ We’re using Bootstrap and Font Awesome. Open up your index.html file and we’
 
 Install bootstrap and fontawesome using bower
 
-bower init #answer the questions to complete bower.json
-
-bower install bootstrap --save
-bower install fontawesome --save
+`bower init` 
+Answer the questions to complete bower.json
+`bower install bootstrap --save`
+`bower install fontawesome --save`
 
  <!DOCTYPE html>
     <html>
