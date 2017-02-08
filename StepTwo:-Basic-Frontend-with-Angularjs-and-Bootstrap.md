@@ -1,11 +1,17 @@
-## Setup Index.html
+# Basic Frontend with Angularjs
 
-We’re using Bootstrap and Font Awesome. Open up your index.html file and we’ll add a simple layout with a navigation bar.
+## Introduction to Angular (Microsoft Virtual Academy)
+Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
 
-Install bootstrap and fontawesome using bower
+## Get libraries
+We’re using Angular, Bootstrap and Font Awesome. These libraries must be added to index.html.
+
+### Learn about Bower Package Manager @ bower.org
+
+Install Angular, bootstrap and fontawesome libraries using bower package manager. Remember to install the packages in the public folder.
 
 `bower init` 
-Answer the questions to complete bower.json
+`bower install angular --save`
 `bower install bootstrap --save`
 `bower install fontawesome --save`
 
