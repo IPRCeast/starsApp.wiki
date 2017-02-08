@@ -1,7 +1,7 @@
 Welcome to the starsApp wiki!
 
-[Foundations](foundation)
-
+[Foundations](Foundation)
+[StepOne](Foundation)
 
 
 [StepOne](StepOne: Basic Backend with Nodejs and Expressjs)
