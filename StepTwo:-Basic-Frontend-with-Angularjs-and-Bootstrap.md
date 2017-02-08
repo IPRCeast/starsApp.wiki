@@ -2,18 +2,24 @@
 
 We’re using Bootstrap and Font Awesome. Open up your index.html file and we’ll add a simple layout with a navigation bar.
 
+Install bootstrap and fontawesome using bower
+
+bower init #answer the questions to complete bower.json
+
+bower install bootstrap --save
+bower install fontawesome --save
+
  <!DOCTYPE html>
     <html>
     <head>
       <!-- SCROLLS -->
-      <!-- load bootstrap and fontawesome via CDN -->
-      <link rel="stylesheet" href="//netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.min.css" />
-      <link rel="stylesheet" href="//netdna.bootstrapcdn.com/font-awesome/4.0.0/css/font-awesome.css" />
+      <!-- load bootstrap and fontawesome -->
+      <link rel="stylesheet" href="//bower/bootstrap.min.css" />
+      <link rel="stylesheet" href="//bower/font-awesome.css" />
 
-      <!-- SPELLS -->
-      <!-- load angular and angular route via CDN -->
-      <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.2.25/angular.min.js"></script>
-          <script src="//ajax.googleapis.com/ajax/libs/angularjs/1.2.25/angular-route.js"></script>
+      <!-- load angular and angular route -->
+      <script src="bower/angular.min.js"></script>
+          <script src="bower/angular-route.js"></script>
       <script src="script.js"></script>
     </head>
     <body>
