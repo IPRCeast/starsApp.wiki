@@ -1,4 +1,4 @@
-# Setup Index.html
+## Setup Index.html
 
 We’re using Bootstrap and Font Awesome. Open up your index.html file and we’ll add a simple layout with a navigation bar.
 
