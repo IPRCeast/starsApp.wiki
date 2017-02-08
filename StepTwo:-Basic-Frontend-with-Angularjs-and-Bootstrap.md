@@ -16,5 +16,8 @@ Install Angular, bootstrap and fontawesome libraries using bower package manager
 `bower install fontawesome --save`
 
  Add libraries to index.html.
+Example ` <script src="bower_components/angular/angular.min.js"></script>`
 
- ` <script src="bower_components/angular/angular.min.js"></script>`
+Include your main application file. i.e. app.js
+
+Using the video as a guide, complete the app.js
