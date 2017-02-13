@@ -20,6 +20,7 @@ Frontend
 *    create : myapp/public/stylesheets
 *    create : myapp/public/stylesheets/style.css
 *    create : myapp/public/views
+*    create : myapp/public/index.html
 
 ## Task: Complete 'hello world' example
 reference: https://expressjs.com/en/starter/hello-world.html
