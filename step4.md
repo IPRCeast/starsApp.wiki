@@ -9,4 +9,5 @@ npm install mongoose --save
 
 ##Connect to mongodb using mongoose
 
+[Use docs to create connection string](http://mongoosejs.com/docs/)
 
