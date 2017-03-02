@@ -5,6 +5,9 @@
 Training:watch the following videos from Codeschool 
 Playlist: https://www.youtube.com/watch?v=ltzQbZrWLds&list=PLuVcDOUVjW2cyvCxByaHGReXWBDW9YhqO
 
+### Read up on HTTP Protocol 1.1
+[https://www.w3.org/Protocols/rfc2616/rfc2616.html](https://www.w3.org/Protocols/rfc2616/rfc2616.html)
+
 ### Complete the following tasks
 Create an account with Github
 Download and install github desktop
