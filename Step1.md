@@ -23,10 +23,15 @@ create server.js file
 `type NUL > server.js`
 
 Add the following code to the server.js file
+
 `var express = require('express')'
+
 'var path = require('path');'
+
 'var app = express()'
+
 'app.listen(80, function () {'
+
 'console.log('Express app listening on port 80!')})`
 
 Service index.html by adding the following code
