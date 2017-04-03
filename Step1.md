@@ -20,15 +20,14 @@ Install expressjs
 `npm install -g express --save`
 
 create server.js file
-`type NUL > server.js`
+`type NUL > app.js`
 
+Add the following code to the app.js file
+``
 
 #References
-## Start: Setup Nodejs and Expressjs
-[https://expressjs.com/en/starter/installing.html](https://expressjs.com/en/starter/installing.html)
+* Setup Nodejs and Expressjs: [https://expressjs.com/en/starter/installing.html](https://expressjs.com/en/starter/installing.html)
 
-## Task: Complete 'hello world' example
-reference: https://expressjs.com/en/starter/hello-world.html
+* Complete 'hello world' example: [https://expressjs.com/en/starter/hello-world.html]
 
-## Task: Service a index.html file 
-reference: https://expressjs.com/en/starter/static-files.html
+* Serving Static Files: [https://expressjs.com/en/starter/static-files.html]
