@@ -1,6 +1,6 @@
 # Scaffold App: Part One
 
-## BACKEND WEB SERVER SETUP
+## BACKEND NODEJS WEB SERVER SETUP
 These instructions are for Windows
 
 ### Prerequisites
@@ -26,14 +26,12 @@ Add the following code to the server.js file
 `var express = require('express')
 var path = require('path');
 var app = express()
-
 app.listen(80, function () {
   console.log('Express app listening on port 80!')
 })`
 
 Service index.html by adding the following code
 `app.use(express.static(path.join(__dirname, 'public')));
-
 app.get('/', function (req, res) {
   res.sendFile(path.join(__dirname, '../public', 'index.html'));
 });`
