@@ -24,15 +24,11 @@ create server.js file
 
 Add the following code to the server.js file
 
-`var express = require('express')'
-
-'var path = require('path');'
-
-'var app = express()'
-
-'app.listen(80, function () {'
-
-'console.log('Express app listening on port 80!')})`
+`var express = require('express')
+'var path = require('path');
+'var app = express()
+'app.listen(80, function () {
+'console.log('Express app listening on port 80!')})
 
 Service index.html by adding the following code
 `app.use(express.static(path.join(__dirname, 'public')));
@@ -49,6 +45,20 @@ change to public directory
 create index.html file
 `type NUL > index.html`
 
+install mongodb libraries and connection
+`npm install mongoose --save`
+
+Include mongoose library. This includes the mongodb client library.
+`var mongoose = require('mongoose');`
+
+database connection string
+`mongoose.connect('mongodb://localhost/meanStackDB', function (err) {
+  if (!err) {
+    console.log('Mongodb connected');
+  } else if (err) {
+    console.log('Mongo failed to connect', err);
+  }
+});`
 
 #References
 * Setup Nodejs and Expressjs: [https://expressjs.com/en/starter/installing.html](https://expressjs.com/en/starter/installing.html)
