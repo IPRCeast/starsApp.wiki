@@ -1,14 +1,14 @@
 # Scaffold App: Part One
 
-## Task: Create directory structure
+## BACKEND SERVER SETUP
 
-Backend
-*  create : myapp
-*    create : myapp/uploads
-*    create : myapp/server.js
-*    create : myapp/routes
-*    create : myapp/models
-*    create : myapp/routes/api.js
+`md meanAppDemo`
+`cd meanAppDemo`
+
+
+
+`type NUL > server.js`
+
 
 Frontend
 *   create : myapp/public
