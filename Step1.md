@@ -20,10 +20,33 @@ Install expressjs
 `npm install -g express --save`
 
 create server.js file
-`type NUL > app.js`
+`type NUL > server.js`
 
-Add the following code to the app.js file
-``
+Add the following code to the server.js file
+`var express = require('express')
+var path = require('path');
+var app = express()
+
+app.listen(80, function () {
+  console.log('Express app listening on port 80!')
+})`
+
+Service index.html by adding the following code
+`app.use(express.static(path.join(__dirname, 'public')));
+
+app.get('/', function (req, res) {
+  res.sendFile(path.join(__dirname, '../public', 'index.html'));
+});`
+
+create directory public
+`md public`
+
+change to public directory
+`cd public`
+
+create index.html file
+`type NUL > index.html`
+
 
 #References
 * Setup Nodejs and Expressjs: [https://expressjs.com/en/starter/installing.html](https://expressjs.com/en/starter/installing.html)
