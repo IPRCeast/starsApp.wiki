@@ -1,14 +1,14 @@
 # Setup Nodejs and Express Web Server and Connect Mongodb
-__These instructions are for Windows
+These instructions are for Windows
 
 ### Prerequisites
 1. Download and install nodejs
 2. Download and install mongodb
 
-create app directory
+Create app directory
  `md meanAppDemo`
 
-change directory to created directory
+Change directory to meanAppDemo
  `cd meanAppDemo`
 
 Initialize App using NPM (Node Package Manager) to create package.json file
@@ -17,7 +17,7 @@ Initialize App using NPM (Node Package Manager) to create package.json file
 Install expressjs
  `npm install -g express --save`
 
-create server.js file
+Create server.js file
  `type NUL > server.js`
 
 Add the following code to the server.js file
@@ -35,22 +35,24 @@ Add the following code to the server.js file
   res.sendFile(path.join(__dirname, '../public', 'index.html'));
  });`
 
-create directory public
+Create directory public
  `md public`
 
-change to public directory
+Change to public directory
  `cd public`
 
-create index.html file
+Create index.html file
  `type NUL > index.html`
 
-install mongodb libraries and connection
+Install mongodb libraries and connection
  `npm install mongoose --save`
 
 Include mongoose library. This includes the mongodb client library.
- `var mongoose = require('mongoose');`
 
-database connection string
+  `var mongoose = require('mongoose');`
+
+Database connection string
+ 
  `mongoose.connect('mongodb://localhost/meanStackDB', function (err) {
    if (!err) {
     console.log('Mongodb connected');
@@ -60,8 +62,8 @@ database connection string
   });`
 
 # References
-* Setup Nodejs and Expressjs: [https://expressjs.com/en/starter/installing.html](https://expressjs.com/en/starter/installing.html)
+* Installing Nodejs and Expressjs: [https://expressjs.com/en/starter/installing.html](https://expressjs.com/en/starter/installing.html)
 
-* Complete 'hello world' example: [https://expressjs.com/en/starter/hello-world.html]
+* Express 'Hello World' example: [https://expressjs.com/en/starter/hello-world.html]
 
 * Serving Static Files: [https://expressjs.com/en/starter/static-files.html]
