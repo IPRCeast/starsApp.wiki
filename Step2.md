@@ -43,7 +43,7 @@ Complete index.html.
 
         `<!-- Application scripts -->`
         `<script src="scripts/app.js"></script>`
-
+        `<script src="scripts/controllers/main.js"></script>`
     `</head>`
 
     `<body>`
@@ -54,8 +54,11 @@ Complete index.html.
 
     `</html>`
 
+Create app.js (the main angular app)
+
+
 
 # References
 
-## Introduction to Angular (Microsoft Virtual Academy) Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
+### Introduction to Angular (Microsoft Virtual Academy) Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
 ### Learn about Bower Package Manager @ https://bower.io/
