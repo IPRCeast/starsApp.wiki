@@ -100,10 +100,19 @@ Add the following code to the main.js file
     `angular.module('meanDemoApp')`
       `.controller('MainCtrl', function ($http, $scope) {`
 
+      `$scope.getData = function() {`
     `$http.get('/applications/')`
-                  `.then(function (response) { `
-              `$scope.applications = response.data;`
-                  `});`
+          `.then(function (response) {`
+            `$scope.applications = response.data;`
+          `});`
+      `}`
+
+    `$scope.getData()`
+
+        `$scope.save = function (firstname, lastname) {`
+          `$http.post('/applications/', {firstname: firstname, lastname:lastname});`
+    `$scope.getData()`
+        `}`
       `});`
 
 
