@@ -56,7 +56,7 @@ Complete index.html.
 
 Create app.js (the main angular app)
 
-`    'use strict';`
+    `'use strict';`
     `// Main module(must be loaded first)`
     `//load angular dependencies`
     `angular`
