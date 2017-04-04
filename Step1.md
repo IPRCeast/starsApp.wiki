@@ -60,7 +60,7 @@ database connection string
   }
 });`
 
-#References
+# References
 * Setup Nodejs and Expressjs: [https://expressjs.com/en/starter/installing.html](https://expressjs.com/en/starter/installing.html)
 
 * Complete 'hello world' example: [https://expressjs.com/en/starter/hello-world.html]
