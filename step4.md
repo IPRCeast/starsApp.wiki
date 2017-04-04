@@ -1,22 +1,20 @@
 # Creating a web API with Mongoose and Expressjs
 
 Create mongoose schema
-`Schema = mongoose.Schema;
-var ApplicationFormSchema = new Schema({
-  firstname: String,
-  lastname: String,
-  email: String,
-  nationality: String,
-  createdAt: Date,
-  updatedAt: Date });
-// keep track of application creation and updates
-ApplicationFormSchema.pre('save', function (next, done) {
-  if (this.isNew) {
-    this.createdAt = Date.now();
-  }
-  this.updatedAt = Date.now();
-  next();
-});`
+              `Schema = mongoose.Schema;
+               var ApplicationFormSchema = new Schema({
+               firstname: String,
+               lastname: String,
+               email: String,
+               nationality: String,
+               createdAt: Date,
+               updatedAt: Date });
+              // keep track of application creation and updates
+              ApplicationFormSchema.pre('save', function (next, done) {
+              if (this.isNew) {this.createdAt = Date.now();}
+              this.updatedAt = Date.now();
+              next();
+              });`
 
 Assign variable to model
 `StudentApplication = mongoose.model('ApplicationFormData');`
