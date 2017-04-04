@@ -55,6 +55,10 @@ Complete index.html.
     `</html>`
 
 Create app.js (the main angular app)
+`md scripts`
+`type NUL > app.js`
+
+Add the following code to the app.js file
 
     `'use strict';`
     `// Main module(must be loaded first)`
@@ -80,6 +84,27 @@ Create app.js (the main angular app)
             `url: '/',`
           `})`
       `}]);`
+
+Create html partial
+`md views`
+`type NUL > main.html`
+
+Create main Controller
+`cd scripts`
+`type NUL > main.js`
+
+Add the following code to the main.js file
+
+    `'use strict';`
+    `//Main controller`
+    `angular.module('meanDemoApp')`
+      `.controller('MainCtrl', function ($http, $scope) {`
+
+    `$http.get('/applications/')`
+                  `.then(function (response) { `
+              `$scope.applications = response.data;`
+                  `});`
+      `});`
 
 
 # References
