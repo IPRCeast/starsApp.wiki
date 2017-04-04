@@ -1,4 +1,4 @@
-# StepThree: Form Creation, Submit and View
+# Form Submission and Data Display using AJAX
 
 Add the following code to main.html
 
@@ -52,10 +52,8 @@ Add the following code to main.html
         `</div>`
 
 
-
-
-#References
-## Bootstrap Forms getbootstrap.com
-## Form Validation: Review documentation on Angular form validation [W3 School Angular Form Validation](https://www.w3schools.com/angular/angular_validation.asp)
-## Angular Data Binding: Review documentation on Angular data binding to input elements [W3 School Angular Forms](https://www.w3schools.com/angular/angular_forms.asp)
-## Angular Messages (for alerting) [ngMessages](https://docs.angularjs.org/api/ngMessages/directive/ngMessages)
+# References
+* Bootstrap Forms getbootstrap.com
+* Form Validation: Review documentation on Angular form validation [W3 School Angular Form Validation](https://www.w3schools.com/angular/angular_validation.asp)
+* Angular Data Binding: Review documentation on Angular data binding to input elements [W3 School Angular Forms](https://www.w3schools.com/angular/angular_forms.asp)
+* Angular Messages (for alerting) [ngMessages](https://docs.angularjs.org/api/ngMessages/directive/ngMessages)
