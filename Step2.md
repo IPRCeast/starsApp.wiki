@@ -1,23 +1,24 @@
 # Basic Frontend with Angularjs
 
-## Introduction to Angular (Microsoft Virtual Academy)
-Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
+Change directory to public
+`cd public`
 
-## Get libraries
-We’re using Angular, Bootstrap and Font Awesome. 
+install Bower
+`npm install bower -g`
 
-### Learn about Bower Package Manager @ https://bower.io/
-
-Install Angular, bootstrap and fontawesome libraries using bower package manager. Remember to install the packages in the public folder.
-
+Initialize Bower
 `bower init` 
+
+Install Angular, bootstrap and fontawesome libraries using bower package manager.
+
 `bower install angular --save`
 `bower install bootstrap --save`
 `bower install fontawesome --save`
 
- Add libraries to index.html.
-Example ` <script src="bower_components/angular/angular.min.js"></script>`
+Add libraries to index.html.
 
-Include your main application file. i.e. app.js
 
-Using the video as a guide, complete the app.js
+# References
+
+## Introduction to Angular (Microsoft Virtual Academy) Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
+### Learn about Bower Package Manager @ https://bower.io/
