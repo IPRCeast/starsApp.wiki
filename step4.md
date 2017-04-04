@@ -23,6 +23,7 @@ Assign variable to model
 Mongoose SCRUD
 
 Search for one application
+
 `app.get('/application/:applicationId', function (req, res) {
    StudentApplication.findOne({_id:req.params.applicationId}).exec(function (err, application) {
     if (err) return res.json(500, err);
