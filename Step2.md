@@ -56,6 +56,30 @@ Complete index.html.
 
 Create app.js (the main angular app)
 
+`    'use strict';`
+    `// Main module(must be loaded first)`
+    `//load angular dependencies`
+    `angular`
+      `.module('meanDemoApp', [`
+        `'ui.router',`
+        `'ui.bootstrap',`
+        `'ngMessages',`
+      `])`
+      `//starts application`
+      `.run(function ($rootScope, $state) {`
+        `$rootScope.$on('$stateChangeError', function (event, toState, toParams, fromState, fromParams, error) {`
+          `$state.go('parent', { reload: true })`
+        `});`
+      `})`
+      `.config(['$stateProvider', '$urlRouterProvider', function ($stateProvider, $urlRouterProvider) {`
+        `$urlRouterProvider.otherwise('/');`
+        `$stateProvider`
+          `.state('parent', {`
+            `controller: 'MainCtrl',`
+            `template: 'views/main.html',`
+            `url: '/',`
+          `})`
+      `}]);`
 
 
 # References
