@@ -11,9 +11,9 @@ Initialize Bower
 
 Install Angular, bootstrap and fontawesome libraries using bower package manager.
 
-`bower install angular --save`
-`bower install bootstrap --save`
-`bower install fontawesome --save`
+            `bower install angular --save`
+            `bower install bootstrap --save`
+            `bower install fontawesome --save`
 
 Add libraries to index.html.
 
