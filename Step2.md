@@ -20,39 +20,40 @@ Install Angular, bootstrap and fontawesome libraries using bower package manager
 
 Complete index.html.
 
-`<!doctype html>`
-`<html>`
+ `<!doctype html>`
+    `<html>`
 
-`<head>`
-    `<meta charset="utf-8">`
-    `<title></title>`
-    `<meta name="Mean Stack Demo App" content="">`
-    `<meta name="viewport" content="width=device-width">`
+    `<head>`
+        `<meta charset="utf-8">`
+        `<title></title>`
+        `<meta name="Mean Stack Demo App" content="">`
+        `<meta name="viewport" content="width=device-width">`
 
-    `<!-- bootstrap css -->`
-    `<link rel="stylesheet" href=" bower_components/bootstrap/dist/css/bootstrap.css" /> -->`
+        `<!-- bootstrap css -->`
+        `<link rel="stylesheet" href=" bower_components/bootstrap/dist/css/bootstrap.css" /> -->`
 
-    `<!-- icons -->`
-    `<link rel="stylesheet" href="bower_components/font-awesome/css/font-awesome.min.css" type="text/css">`
+        `<!-- icons -->`
+        `<link rel="stylesheet" href="bower_components/font-awesome/css/font-awesome.min.css" type="text/css">`
 
-    `<!-- js libraries -->`
-    `<script src="bower_components/angular/angular.min.js"></script>`
-    `<script src="bower_components/angular-messages/angular-messages.js"></script>`
-    `<script src="bower_components/angular-ui-router/release/angular-ui-router.min.js"></script>`
-    `<script src="bower_components/angular-bootstrap/ui-bootstrap-tpls.min.js"></script>`
+        `<!-- js libraries -->`
+        `<script src="bower_components/angular/angular.min.js"></script>`
+        `<script src="bower_components/angular-messages/angular-messages.js"></script>`
+        `<script src="bower_components/angular-ui-router/release/angular-ui-router.min.js"></script>`
+        `<script src="bower_components/angular-bootstrap/ui-bootstrap-tpls.min.js"></script>`
 
-    `<!-- Application scripts -->`
-    `<script src="scripts/app.js"></script>`
+        `<!-- Application scripts -->`
+        `<script src="scripts/app.js"></script>`
 
-`</head>`
+    `</head>`
 
-`<body>`
-    `<div ng-app="meanDemoApp">`
-        `<div ui-view></div>`
-    `</div>`
-`</body>`
+    `<body>`
+        `<div ng-app="meanDemoApp">`
+            `<div ui-view></div>`
+        `</div>`
+    `</body>`
 
-`</html>`
+    `</html>`
+
 
 # References
 
