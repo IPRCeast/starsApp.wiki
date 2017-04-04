@@ -18,11 +18,10 @@ Install Angular, bootstrap and fontawesome libraries using bower package manager
             `bower install bootstrap --save`
             `bower install fontawesome --save`
 
-Complete index.html.
+Complete index.html using the following code.
 
- `<!doctype html>`
+  `<!doctype html>`
     `<html>`
-
     `<head>`
         `<meta charset="utf-8">`
         `<title></title>`
@@ -55,8 +54,9 @@ Complete index.html.
     `</html>`
 
 Create app.js (the main angular app)
-`md scripts`
-`type NUL > app.js`
+
+ `md scripts`
+ `type NUL > app.js`
 
 Add the following code to the app.js file
 
@@ -86,12 +86,14 @@ Add the following code to the app.js file
       `}]);`
 
 Create html partial
-`md views`
-`type NUL > main.html`
+
+ `md views`
+ `type NUL > main.html`
 
 Create main Controller
-`cd scripts`
-`type NUL > main.js`
+
+ `cd scripts`
+ `type NUL > main.js`
 
 Add the following code to the main.js file
 
@@ -118,5 +120,5 @@ Add the following code to the main.js file
 
 # References
 
-### Introduction to Angular (Microsoft Virtual Academy) Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
-### Learn about Bower Package Manager @ https://bower.io/
+* Introduction to Angular (Microsoft Virtual Academy) Watch Video: https://www.youtube.com/watch?v=X2y3LsatpQo
+* Learn about Bower Package Manager @ https://bower.io/
