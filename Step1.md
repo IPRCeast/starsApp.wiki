@@ -5,6 +5,10 @@ These instructions are for Windows
 1. Download and install nodejs
 2. Download and install mongodb
 
+Create folder data folder
+ `cd\` 
+`md data`
+
 Create app directory
  `md meanAppDemo`
 
