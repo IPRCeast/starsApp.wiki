@@ -80,7 +80,7 @@ Add the following code to the app.js file
         `$stateProvider`
           `.state('parent', {`
             `controller: 'MainCtrl',`
-            `template: 'views/main.html',`
+            `templateUrl: 'views/main.html',`
             `url: '/',`
           `})`
       `}]);`
