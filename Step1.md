@@ -33,15 +33,13 @@ Add the following code to the server.js file
   var bodyParser = require('body-parser');
   app.use(bodyParser.urlencoded({ extended: true }));
   app.use(bodyParser.json());
-
   app.listen(80, function () {
   console.log('Express app listening on port 80!')})`
-
- Service index.html by adding the following code
- app.use(express.static(path.join(__dirname, 'public')));
- app.get('/', function (req, res) {
+  Service index.html by adding the following code
+  app.use(express.static(path.join(__dirname, 'public')));
+  app.get('/', function (req, res) {
   res.sendFile(path.join(__dirname, '../public', 'index.html'));
- });`
+  });`
 
 Create directory public
  `md public`
