@@ -38,8 +38,7 @@ Add the following code to the server.js file
   console.log('Express app listening on port 80!')})`
 
  Service index.html by adding the following code
-
- `app.use(express.static(path.join(__dirname, 'public')));
+ app.use(express.static(path.join(__dirname, 'public')));
  app.get('/', function (req, res) {
   res.sendFile(path.join(__dirname, '../public', 'index.html'));
  });`
