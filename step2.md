@@ -1,5 +1,7 @@
 # Creating a web API with Mongoose and Expressjs
 
+Add the following code to the server.js file
+
 Create mongoose schema
 
               `Schema = mongoose.Schema;
