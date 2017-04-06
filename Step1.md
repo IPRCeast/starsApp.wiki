@@ -20,6 +20,7 @@ Initialize App using NPM (Node Package Manager) to create package.json file
 
 Install expressjs
  `npm install -g express --save`
+ `npm install mongooose --save`
 
 Create server.js file
  `type NUL > server.js`
