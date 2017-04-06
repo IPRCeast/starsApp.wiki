@@ -17,7 +17,8 @@ Create mongoose schema
               if (this.isNew) {this.createdAt = Date.now();}
               this.updatedAt = Date.now();
               next();
-              });`
+              });
+mongoose.model('ApplicationFormData', ApplicationFormSchema);`
 
 Assign variable to model
 `StudentApplication = mongoose.model('ApplicationFormData');`
