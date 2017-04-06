@@ -42,7 +42,7 @@ Complete index.html using the following code.
 
         `<!-- Application scripts -->`
         `<script src="scripts/app.js"></script>`
-        `<script src="scripts/controllers/main.js"></script>`
+        `<script src="scripts/main.js"></script>`
     `</head>`
 
     `<body>`
