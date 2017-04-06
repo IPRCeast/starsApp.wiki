@@ -30,6 +30,10 @@ Add the following code to the server.js file
  `var express = require('express')
   var path = require('path');
   var app = express()
+  var bodyParser = require('body-parser');
+  app.use(bodyParser.urlencoded({ extended: true }));
+  app.use(bodyParser.json());
+
   app.listen(80, function () {
   console.log('Express app listening on port 80!')})`
 
